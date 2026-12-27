@@ -6,6 +6,8 @@ On a freezing night in an Iranian home, the gas heater is your fastest way to ge
 
 A first-person comedy horror game by **Amirhossein Avizheh — AiVizheh**. The interface and subtitles are in Persian. The heating inspector is a fictional satirical caricature of Masoud Pezeshkian. All dialogue is invented for the game.
 
+[![Deploy on Paasta](https://paasta.cloud/deploy-button.svg)](https://paasta.cloud/deploy?repository=https%3A%2F%2Fgithub.com%2Faivizheh%2Fpezeshkian-game&ref=main)
+
 ![The heater beside a frosted window, with the Persian objective on screen](docs/screenshots/desktop-ignition.jpg)
 
 ## How to escape
@@ -39,6 +41,24 @@ The quiet alley after the gate depicts grief and the loss of an infant without g
 Click Start to enable audio and pointer lock. If mouse capture is interrupted, resume and click the scene. Open **تنظیمات** from the menu or pause screen to change mouse sensitivity, audio levels or graphics quality.
 
 ![Landscape browser view with independent movement, sprint and interaction controls](docs/screenshots/landscape-play.jpg)
+
+## Deploy on Paasta Cloud
+
+1. To run your own instance of the game, click **Deploy on Paasta** above and sign in to Paasta Cloud.
+2. Keep the `main` branch and the repository root. The game needs no environment variables or API keys.
+3. Review the resources and cost before confirming deployment. Once the build finishes and the service is ready, open its HTTPS address to play.
+
+<div dir="rtl" lang="fa">
+
+### استقرار روی پاستاکلود
+
+۱. برای راه‌اندازی نسخهٔ مستقل بازی در حساب خودتان، روی دکمهٔ **Deploy on Paasta** در بالای صفحه کلیک کنید و وارد پاستاکلود شوید.
+
+۲. مطمئن شوید که شاخهٔ `main` و ریشهٔ مخزن انتخاب شده‌اند. بازی به متغیر محیطی یا کلید API نیاز ندارد.
+
+۳. منابع و هزینه را بررسی کنید. پس از تأیید استقرار و پایان ساخت، بازی را از نشانی HTTPS سرویس خودتان باز کنید.
+
+</div>
 
 ## Run locally
 
